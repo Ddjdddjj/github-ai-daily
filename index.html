@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GitHub 新库早报 · 工作台</title>
+<link rel="preconnect" href="https://miaoda.feishu.cn" crossorigin>
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@700;900&display=swap">
+<style>
+  :root{
+    --bg:#0a0e15; --panel:#111823; --panel2:#17212f; --line:#1f2b3a;
+    --txt:#e8eef6; --dim:#8494a8; --dim2:#5d6b7d;
+    --agent:#b48bff; --coding:#6aa8ff; --local:#3ee0a1; --train:#ffb454;
+    --media:#ff7ab6; --data:#9ae06a; --other:#8f9bab;
+    --accent:#3ee0a1;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    background:radial-gradient(1000px 480px at 15% -10%,#16243a 0%,rgba(10,14,21,0) 60%),
+               radial-gradient(820px 420px at 95% 0%,#182a22 0%,rgba(10,14,21,0) 55%),var(--bg);
+    color:var(--txt);min-height:100vh;
+    font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:1120px;margin:0 auto;padding:0 16px 64px}
+
+  /* 顶栏 */
+  .top{position:sticky;top:0;z-index:20;background:rgba(10,14,21,.84);
+    backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+  .top-in{max-width:1120px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:8px;font-weight:700;font-size:15px;letter-spacing:.3px}
+  .pulse{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 11px var(--accent);flex:none}
+  .top-r{margin-left:auto;display:flex;align-items:center;gap:9px}
+  .clock{font-size:12px;color:var(--dim2);white-space:nowrap}
+  .btn{background:var(--panel2);border:1px solid var(--line);color:var(--txt);border-radius:8px;
+    padding:6px 11px;font-size:12.5px;cursor:pointer;font-family:inherit;transition:.16s}
+  .btn:hover{border-color:#33465e;background:#1d2938}
+  .btn[disabled]{opacity:.5;cursor:progress}
+
+  /* 报头 */
+  .head{padding:30px 0 6px}
+  .kicker{display:inline-block;font-size:11.5px;color:var(--dim);border:1px solid var(--line);
+    border-radius:999px;padding:3.5px 10px;background:rgba(23,33,47,.6);margin-bottom:14px}
+  .kicker b{color:var(--accent)}
+  h1{font-family:"Noto Serif SC",Georgia,serif;font-size:clamp(24px,5vw,34px);font-weight:900;line-height:1.22;letter-spacing:-.4px}
+  h1 em{font-style:normal;background:linear-gradient(92deg,#3ee0a1,#6aa8ff 60%,#b48bff);
+    -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+  .lede{margin-top:11px;color:var(--dim);font-size:13.5px;line-height:1.75;max-width:720px}
+
+  /* 指标 */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin:22px 0 4px}
+  .stat{background:linear-gradient(180deg,rgba(23,33,47,.9),rgba(17,24,35,.9));
+    border:1px solid var(--line);border-radius:11px;padding:11px 13px}
+  .stat .k{font-size:11px;color:var(--dim2);letter-spacing:.3px}
+  .stat .v{font-size:19px;font-weight:800;margin-top:4px;font-variant-numeric:tabular-nums}
+  .stat .v small{font-size:11.5px;color:var(--dim);font-weight:600;margin-left:2px}
+
+  /* 状态条 */
+  .status{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:16px 0 0;
+    font-size:12px;color:var(--dim2);padding:8px 11px;border:1px dashed var(--line);border-radius:7px;
+    background:rgba(23,33,47,.35)}
+  .status b{color:var(--dim);font-weight:600;font-variant-numeric:tabular-nums}
+  .dot{width:6px;height:6px;border-radius:50%;background:var(--accent);flex:none}
+  .dot.warn{background:var(--train)}
+
+  /* 控件 */
+  .ctl{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin:22px 0 12px}
+  .search{position:relative;flex:1 1 240px;min-width:170px}
+  .search .ic{position:absolute;left:10px;top:50%;transform:translateY(-50%);color:var(--dim2);font-size:13px}
+  .search input{width:100%;background:var(--panel);border:1px solid var(--line);border-radius:9px;
+    color:var(--txt);font-family:inherit;font-size:13px;padding:9px 32px 9px 31px;outline:none;transition:.16s}
+  .search input:focus{border-color:#33465e;background:#131b27}
+  .search input::placeholder{color:var(--dim2)}
+  .search .clr{position:absolute;right:8px;top:50%;transform:translateY(-50%);color:var(--dim2);
+    cursor:pointer;font-size:14px;line-height:1;display:none;background:none;border:none;padding:2px}
+  select{background:var(--panel);border:1px solid var(--line);border-radius:9px;color:var(--txt);
+    font-family:inherit;font-size:12.5px;padding:9px 28px 9px 11px;outline:none;cursor:pointer;
+    appearance:none;-webkit-appearance:none;
+    background-image:linear-gradient(45deg,transparent 50%,#8494a8 50%),linear-gradient(135deg,#8494a8 50%,transparent 50%);
+    background-size:4.5px 4.5px,4.5px 4.5px;background-position:calc(100% - 14px) 16px,calc(100% - 9.5px) 16px;background-repeat:no-repeat}
+  .tags{display:flex;gap:6px;flex-wrap:wrap;width:100%}
+  .tag{display:inline-flex;align-items:center;gap:5px;cursor:pointer;user-select:none;
+    border:1px solid var(--line);background:rgba(23,33,47,.55);color:var(--dim);
+    border-radius:999px;padding:5px 11px;font-size:12px;transition:.15s}
+  .tag:hover{color:var(--txt);border-color:#33465e}
+  .tag .n{font-size:10.5px;color:var(--dim2);font-variant-numeric:tabular-nums}
+  .tag.on{font-weight:700;color:#08131a;border-color:transparent;background:var(--accent)}
+  .tag.on .n{color:rgba(8,19,26,.55)}
+  .tag.on[data-cat="agent"]{background:var(--agent);color:#0f0819}
+  .tag.on[data-cat="coding"]{background:var(--coding);color:#06111f}
+  .tag.on[data-cat="local"]{background:var(--local);color:#06170f}
+  .tag.on[data-cat="train"]{background:var(--train);color:#1c1203}
+  .tag.on[data-cat="media"]{background:var(--media);color:#1f0713}
+  .tag.on[data-cat="data"]{background:var(--data);color:#101a06}
+  .tag.on[data-cat="other"]{background:var(--other);color:#0b1016}
+
+  .count{font-size:12px;color:var(--dim2);margin-bottom:11px;min-height:16px}
+  .count b{color:var(--txt);font-variant-numeric:tabular-nums}
+
+  /* 卡片 */
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:11px}
+  .card{position:relative;background:linear-gradient(180deg,rgba(23,33,47,.7),rgba(15,21,30,.92));
+    border:1px solid var(--line);border-radius:12px;padding:14px 14px 12px;
+    display:flex;flex-direction:column;gap:8px;transition:.18s}
+  .card:hover{border-color:#31445c;transform:translateY(-2px);box-shadow:0 12px 26px -18px #000}
+  .card::before{content:"";position:absolute;left:0;top:13px;bottom:13px;width:2.5px;border-radius:8px;background:var(--c)}
+  .c-agent{--c:var(--agent)}.c-coding{--c:var(--coding)}.c-local{--c:var(--local)}
+  .c-train{--c:var(--train)}.c-media{--c:var(--media)}.c-data{--c:var(--data)}.c-other{--c:var(--other)}
+
+  .ch{display:flex;align-items:flex-start;gap:9px}
+  .nm{flex:1;min-width:0;font-size:14px;font-weight:700;line-height:1.4;word-break:break-word}
+  .nm .own{color:var(--dim2);font-weight:400}
+  .nm a{color:inherit;text-decoration:none;border-bottom:1px solid transparent}
+  .nm a:hover{border-bottom-color:var(--c)}
+  .st{flex:none;display:inline-flex;align-items:center;gap:3px;font-size:11.5px;font-weight:700;
+    color:var(--train);background:rgba(255,180,84,.1);border:1px solid rgba(255,180,84,.22);
+    border-radius:6px;padding:2.5px 6px;font-variant-numeric:tabular-nums}
+  .ds{font-size:13px;line-height:1.65;color:#c3d0e0}
+  .ds mark{background:rgba(62,224,161,.18);color:var(--local);border-radius:3px;padding:0 2px}
+  .tps{display:flex;flex-wrap:wrap;gap:4px}
+  .tps i{font-style:normal;font-size:10.5px;color:var(--dim);background:rgba(31,43,58,.7);border-radius:4px;padding:2px 6px}
+  .ft{margin-top:auto;display:flex;align-items:center;gap:7px;flex-wrap:wrap;
+    padding-top:8px;border-top:1px dashed rgba(31,43,58,.9);font-size:11px;color:var(--dim2)}
+  .ft .lg{display:inline-flex;align-items:center;gap:4px}
+  .ft .lg b{width:6px;height:6px;border-radius:50%;background:var(--c);display:inline-block}
+  .ft .go{margin-left:auto;color:var(--dim);text-decoration:none;transition:.15s}
+  .ft .go:hover{color:var(--c)}
+  .new{font-size:9.5px;color:var(--accent);border:1px solid rgba(62,224,161,.35);border-radius:3px;padding:0 4px;line-height:1.6}
+  .empty{grid-column:1/-1;text-align:center;color:var(--dim2);font-size:13px;padding:48px 0;
+    border:1px dashed var(--line);border-radius:12px}
+
+  .foot{margin-top:30px;padding-top:14px;border-top:1px solid var(--line);font-size:11.5px;color:var(--dim2);line-height:1.85}
+  .foot b{color:var(--dim);font-weight:600}
+
+  @media (max-width:620px){
+    .wrap{padding:0 12px 52px}
+    .top-in{padding:9px 12px}
+    .clock{display:none}
+    .head{padding:22px 0 4px}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .stat .v{font-size:17px}
+    .grid{grid-template-columns:1fr;gap:10px}
+    select{flex:1 1 128px}
+  }
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="top-in">
+    <div class="brand"><span class="pulse"></span>GitHub 新库早报</div>
+    <div class="top-r">
+      <span class="clock" id="clock">—</span>
+      <button class="btn" id="reload" type="button">重新读取 data.json</button>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="head">
+    <span class="kicker">近 <b>7</b> 天新建 · 每日 08:00 自动采集</span>
+    <h1>今天冒出来的 AI 新库，<br><em>先过筛子再进早报</em></h1>
+    <p class="lede">只收最近 7 天建仓的库。空壳、批量马甲、纯排行站先在脚本里拦掉一轮，剩下的按 star 增速排队。</p>
+
+    <div class="stats">
+      <div class="stat"><div class="k">收录</div><div class="v" id="s1">—</div></div>
+      <div class="stat"><div class="k">合计 star</div><div class="v" id="s2">—</div></div>
+      <div class="stat"><div class="k">48h 内新建</div><div class="v" id="s3">—</div></div>
+      <div class="stat"><div class="k">覆盖语言</div><div class="v" id="s4">—</div></div>
+    </div>
+
+    <div class="status" id="status"><span class="dot warn"></span><span>读取 data.json…</span></div>
+  </div>
+
+  <div class="ctl">
+    <div class="search">
+      <span class="ic">⌕</span>
+      <input id="q" type="search" placeholder="搜仓库名、简介、语言、topic…（按 / 聚焦）" autocomplete="off" spellcheck="false">
+      <button class="clr" id="clr" type="button" aria-label="清空">×</button>
+    </div>
+    <select id="sort">
+      <option value="stars">按 star 排序</option>
+      <option value="new">按建仓时间</option>
+      <option value="vel">按 star 增速</option>
+    </select>
+    <div class="tags" id="tags"></div>
+  </div>
+
+  <div class="count" id="count"></div>
+  <div class="grid" id="grid"></div>
+
+  <div class="foot">
+    <b>口径：</b>建仓 ≤ 7 天、非 fork、star ≥ 120、命中 AI 相关 topic；空壳判定含「体积 &lt;100KB 却 300+ star」「500+ star 但 0 fork」「同分钟批量建仓」。<br>
+    <b>提醒：</b>star 是采集时刻值，新库尤其要看提交节奏与 license 能否商用。
+  </div>
+</div>
+
+<script>
+/* ===== 分类：按 topic / 描述关键词归类，不依赖 fetch.js 额外字段 ===== */
+const CATS = {
+  agent:  "Agent 智能体",
+  coding: "编码 Agent 工具",
+  local:  "本地 / 端侧推理",
+  train:  "训练 · 微调",
+  media:  "创作 · 多模态",
+  data:   "数据 · 知识 · 办公",
+  other:  "其他"
+};
+const RULES = [
+  ["local",  /local-llm|ollama|gguf|llama-cpp|on-device|offline|mlx|edge-ai|quantiz/i],
+  ["train",  /fine-?tun|lora|post-?training|rlhf|distill|mlops|sft/i],
+  ["media",  /text-to-(video|image|music|audio)|video|image|music|audio|sprite|pixel|voice|tts|diffusion|comfy/i],
+  ["coding", /claude-code|codex|cursor|coding-agent|mcp|agent-skills|subagent|code-review|refactor|profiler|security|prompt/i],
+  ["agent",  /agent|autonomous|multi-agent|computer-use|browser-use|orchestr/i],
+  ["data",   /rag|knowledge-graph|ontology|retrieval|vector|sql|database|notion|office|cad|bim|document/i]
+];
+function classify(r){
+  const hay = [r.name, r.desc, r.lang || "", (r.topics || []).join(" ")].join(" ").toLowerCase();
+  for (const [cat, re] of RULES) if (re.test(hay)) return cat;
+  return "other";
+}
+
+/* ===== 兼容两种数据格式：fetch.js 产出的 与 手工维护的 ===== */
+function normalize(raw){
+  const list = Array.isArray(raw) ? raw : (raw.picks || []).concat(raw.reserves || []);
+  return list.map(r => {
+    const created = r.created || r.created_at || "";
+    const stars = r.stars != null ? r.stars : (r.stargazers_count || 0);
+    const ageH = created ? Math.max((Date.now() - new Date(created)) / 36e5, 1) : 0;
+    const o = {
+      name: r.name || r.full_name || "unknown/repo",
+      url: r.url || r.html_url || ("https://github.com/" + (r.full_name || "")),
+      desc: (r.desc || r.description || "").trim(),
+      stars,
+      created,
+      lang: r.language || r.lang || "未标注",
+      lic: r.lic || (r.license && r.license.spdx_id) || "未标注",
+      topics: (r.topics || []).slice(0, 4)
+    };
+    o.cat = r.cat || classify(o);
+    o.vel = r.velocity != null ? r.velocity : (ageH ? Math.round(stars / ageH * 10) / 10 : 0);
+    o.ageH = Math.round(ageH);
+    return o;
+  });
+}
+
+/* ===== 离线兜底：2026-12-16 快照 ===== */
+const FALLBACK = [
+  { name:"walidboulanouar/freefall", url:"https://github.com/walidboulanouar/freefall",
+    desc:"macOS 上说话的桌面 Agent：你讲一句，它自己找控件、点下去。模型可换 Claude / Gemini / OpenAI，也能接本地跑。",
+    stars:12958, created:"2026-12-15T00:03:35Z", language:"Python", lic:"MIT",
+    topics:["ai-agent","computer-use","voice-assistant"] },
+  { name:"ACE-Music/ACE-Music-V1-Flash", url:"https://github.com/ACE-Music/ACE-Music-V1-Flash",
+    desc:"在自己电脑上整首生成歌曲：2B 循环语言模型 + DiT + 音频解码器，出歌快过播放速度，支持 MLX / vLLM / C++。",
+    stars:2835, created:"2026-12-11T04:21:45Z", language:"Python", lic:"Apache-2.0",
+    topics:["text-to-music","mlx","looped-transformer"] },
+  { name:"future-agi/omega", url:"https://github.com/future-agi/omega",
+    desc:"面向长时运行、能自我改进的自主 Agent 与 Agent 团队框架，Apache-2.0，按生产环境设计。",
+    stars:1081, created:"2026-12-10T07:24:56Z", language:"TypeScript", lic:"Apache-2.0",
+    topics:["agent-framework","autonomous-agents","multi-agent"] },
+  { name:"cayden970207/nb3-pixel-character-craft", url:"https://github.com/cayden970207/nb3-pixel-character-craft",
+    desc:"给 2D 游戏做像素角色的 Agent 技能包：12 套画风起点、CC0 骨骼小人、无损网格切图与自动镜像拼图。",
+    stars:880, created:"2026-12-13T03:00:55Z", language:"Python", lic:"NOASSERTION",
+    topics:["agent-skill","pixel-art","sprite-sheet"] },
+  { name:"hejingzhouai/geminidock", url:"https://github.com/hejingzhouai/geminidock",
+    desc:"把 macOS 上的 Gemini.app 变成后台静默子代理，通过 MCP 和 CLI 给 Claude Code、Codex、Cursor 直接调用。",
+    stars:822, created:"2026-12-12T03:51:51Z", language:"Python", lic:"MIT",
+    topics:["mcp","subagent","macos"] },
+  { name:"Exploit-Garbage/Plumb", url:"https://github.com/Exploit-Garbage/Plumb",
+    desc:"多 Agent 0day 漏洞研究系统：真实部署、在线 RCE 验证，附完整推理轨迹。",
+    stars:739, created:"2026-12-12T12:06:44Z", language:"Python", lic:"Apache-2.0",
+    topics:["autonomous-agents","security-research","rce"] }
+];
+
+/* ===== 状态 ===== */
+let DATA = [], live = false, meta = null;
+const state = { q:"", cat:"all", sort:"stars" };
+
+const fmt = n => n >= 1e4 ? (n/1e3).toFixed(1).replace(/\.0$/,"") + "k"
+              : n >= 1e3 ? (n/1e3).toFixed(1) + "k" : String(n);
+const pad = n => String(n).padStart(2,"0");
+const dayOf = iso => { if(!iso) return "—"; const d = new Date(iso); return pad(d.getMonth()+1)+"/"+pad(d.getDate()); };
+
+/* ===== 指标 ===== */
+function renderStats(){
+  const total = DATA.reduce((a,r)=>a+r.stars,0);
+  const fresh = DATA.filter(r=>r.ageH>0 && r.ageH<=48).length;
+  const langs = new Set(DATA.map(r=>r.lang).filter(l=>l && l!=="未标注"));
+  document.getElementById("s1").innerHTML = DATA.length + "<small>个</small>";
+  document.getElementById("s2").innerHTML = fmt(total) + "<small>★</small>";
+  document.getElementById("s3").innerHTML = fresh + "<small>个</small>";
+  document.getElementById("s4").innerHTML = langs.size + "<small>种</small>";
+}
+
+/* ===== 状态条 ===== */
+function renderStatus(){
+  const el = document.getElementById("status");
+  if(live){
+    const when = meta && (meta.generatedAt || meta.updatedAt);
+    el.innerHTML = '<span class="dot"></span><span>已读取 data.json · ' + DATA.length + ' 条'
+      + (when ? ' · 采集于 <b>' + dayOf(when) + '</b>' : '')
+      + (meta && meta.dropped ? ' · 拦掉 <b>' + meta.dropped + '</b> 个空壳' : '')
+      + '</span>';
+    document.getElementById("clock").textContent = when ? "数据 " + dayOf(when) : "已同步";
+  }else{
+    el.innerHTML = '<span class="dot warn"></span><span>没读到 data.json，正在显示内置快照（2026-12-16）。跑一次 Actions 后这里会换成当天数据。</span>';
+    document.getElementById("clock").textContent = "内置快照 12/16";
+  }
+}
+
+/* ===== 分类标签 ===== */
+function renderTags(){
+  const keys = Object.keys(CATS);
+  const html = ['<span class="tag' + (state.cat==="all"?" on":"") + '" data-cat="all">全部 <span class="n">' + DATA.length + '</span></span>']
+    .concat(keys.map(k=>{
+      const n = DATA.filter(r=>r.cat===k).length;
+      if(!n) return "";
+      return '<span class="tag' + (state.cat===k?" on":"") + '" data-cat="' + k + '">' + CATS[k] + ' <span class="n">' + n + '</span></span>';
+    })).join("");
+  const box = document.getElementById("tags");
+  box.innerHTML = html;
+  box.querySelectorAll(".tag").forEach(el=>{
+    el.onclick = () => { state.cat = el.dataset.cat; renderTags(); renderCards(); };
+  });
+}
+
+/* ===== 卡片 ===== */
+function hit(r){
+  if(state.cat !== "all" && r.cat !== state.cat) return false;
+  if(!state.q) return true;
+  const hay = (r.name + " " + r.desc + " " + r.lang + " " + r.topics.join(" ")).toLowerCase();
+  return hay.indexOf(state.q.toLowerCase()) > -1;
+}
+function mark(text, q){
+  if(!q) return text;
+  const i = text.toLowerCase().indexOf(q.toLowerCase());
+  if(i < 0) return text;
+  return text.slice(0,i) + "<mark>" + text.slice(i, i+q.length) + "</mark>" + text.slice(i+q.length);
+}
+function renderCards(){
+  const list = DATA.filter(hit).sort((a,b)=>{
+    if(state.sort === "vel") return b.vel - a.vel || b.stars - a.stars;
+    if(state.sort === "new") return new Date(b.created||0) - new Date(a.created||0);
+    return b.stars - a.stars;
+  });
+
+  document.getElementById("count").innerHTML = list.length
+    ? '筛出 <b>' + list.length + '</b> 个 · 合计 <b>' + list.reduce((a,r)=>a+r.stars,0).toLocaleString("en-US") + '</b> ★'
+    : '没有命中的仓库，换个词或点回「全部」';
+
+  const grid = document.getElementById("grid");
+  if(!list.length){
+    grid.innerHTML = '<div class="empty">这一组是空的，清掉筛选再看看。</div>';
+    return;
+  }
+
+  grid.innerHTML = list.map(r=>{
+    const parts = r.name.split("/");
+    const own = parts.length > 1 ? parts[0] : "";
+    const nm = parts.length > 1 ? parts[1] : parts[0];
+    const isNew = r.ageH > 0 && r.ageH <= 48;
+    return '<article class="card c-' + r.cat + '">'
+      + '<div class="ch">'
+      +   '<div class="nm"><a href="' + r.url + '" target="_blank" rel="noopener">'
+      +     (own ? '<span class="own">' + own + '/</span>' : '') + mark(nm, state.q) + '</a></div>'
+      +   '<span class="st">★ ' + fmt(r.stars) + '</span>'
+      + '</div>'
+      + '<p class="ds">' + (state.q ? mark(r.desc, state.q) : r.desc) + '</p>'
+      + (r.topics.length ? '<div class="tps">' + r.topics.map(t=>"<i>" + t + "</i>").join("") + '</div>' : '')
+      + '<div class="ft">'
+      +   '<span class="lg"><b></b>' + r.lang + '</span>'
+      +   '<span>' + r.lic + '</span>'
+      +   '<span>' + dayOf(r.created) + '</span>'
+      +   (r.vel ? '<span>+' + r.vel + '★/h</span>' : '')
+      +   (isNew ? '<span class="new">新</span>' : '')
+      +   '<a class="go" href="' + r.url + '" target="_blank" rel="noopener">仓库 ↗</a>'
+      + '</div>'
+      + '</article>';
+  }).join("");
+}
+
+/* ===== 读取数据 ===== */
+async function load(){
+  const btn = document.getElementById("reload");
+  btn.disabled = true;
+  try{
+    const res = await fetch("data.json?" + Date.now(), { cache:"no-store" });
+    if(!res.ok) throw new Error("HTTP " + res.status);
+    const raw = await res.json();
+    meta = Array.isArray(raw) ? null : raw;
+    DATA = normalize(raw);
+    live = DATA.length > 0;
+    if(!live) throw new Error("empty");
+  }catch(e){
+    DATA = normalize(FALLBACK);
+    live = false;
+  }
+  btn.disabled = false;
+  renderStats(); renderStatus(); renderTags(); renderCards();
+}
+
+/* ===== 交互 ===== */
+const qEl = document.getElementById("q");
+const clrEl = document.getElementById("clr");
+qEl.addEventListener("input", e=>{
+  state.q = e.target.value.trim();
+  clrEl.style.display = state.q ? "block" : "none";
+  renderCards();
+});
+clrEl.addEventListener("click", ()=>{
+  qEl.value = ""; state.q = ""; clrEl.style.display = "none"; qEl.focus(); renderCards();
+});
+document.getElementById("sort").addEventListener("change", e=>{
+  state.sort = e.target.value; renderCards();
+});
+document.getElementById("reload").addEventListener("click", load);
+document.addEventListener("keydown", e=>{
+  if(e.key === "/" && document.activeElement.tagName !== "INPUT"){
+    e.preventDefault(); qEl.focus();
+  }
+  if(e.key === "Escape" && document.activeElement === qEl){ qEl.blur(); }
+});
+
+load();
+</script>
+</body>
+</html>
