@@ -1,0 +1,201 @@
+{
+  "generatedAt": "2026-12-21T04:53:18.135Z",
+  "window": {
+    "days": 7,
+    "since": "2026-12-14",
+    "minStars": 120
+  },
+  "scanned": 58,
+  "passed": 54,
+  "dropped": 4,
+  "droppedSamples": [
+    {
+      "name": "getcheap-dev/get-cheap-ai",
+      "why": [
+        "无有效描述"
+      ]
+    },
+    {
+      "name": "vunokfertoas/ai-stocks",
+      "why": [
+        "体积 <100KB 却有 300+ star，疑似空壳"
+      ]
+    },
+    {
+      "name": "chang416/Qwen4-Max-Astra",
+      "why": [
+        "命中黑名单关键词"
+      ]
+    },
+    {
+      "name": "DeadInternetStudios/dead-internet-skills",
+      "why": [
+        "无有效描述"
+      ]
+    }
+  ],
+  "picks": [
+    {
+      "name": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "stars": 36628,
+      "forks": 6217,
+      "created": "2026-12-15T00:03:35Z",
+      "lang": "Python",
+      "lic": "MIT",
+      "topics": [
+        "ai-agent",
+        "claude",
+        "computer-use",
+        "desktop-agent"
+      ],
+      "homepage": "freefall.run",
+      "size": 11100,
+      "ageHours": 149,
+      "velocity": 246.1
+    },
+    {
+      "name": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "stars": 6697,
+      "forks": 966,
+      "created": "2026-12-14T22:23:08Z",
+      "lang": "JavaScript",
+      "lic": "MIT",
+      "topics": [
+        "ai-agent",
+        "chatgpt",
+        "codex",
+        "computer-use"
+      ],
+      "homepage": "https://saadkamal.github.io/opensky/",
+      "size": 96868,
+      "ageHours": 151,
+      "velocity": 44.5
+    },
+    {
+      "name": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "desc": "3D modeling, lighting and path tracing for AI agents. One 1.15 MB file, no dependencies. v1.0.1: fast, leak-free booleans and smaller GLBs.",
+      "stars": 2483,
+      "forks": 214,
+      "created": "2026-12-18T20:56:48Z",
+      "lang": "Python",
+      "lic": "MIT",
+      "topics": [
+        "3d",
+        "agents",
+        "ai-agents",
+        "cad"
+      ],
+      "homepage": "https://github.com/bndrwe/bob/releases/latest",
+      "size": 30998,
+      "ageHours": 56,
+      "velocity": 44.4
+    },
+    {
+      "name": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "desc": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "stars": 4604,
+      "forks": 499,
+      "created": "2026-12-15T09:45:49Z",
+      "lang": "Rust",
+      "lic": "Apache-2.0",
+      "topics": [
+        "codex",
+        "computer-use",
+        "computer-use-agent",
+        "deepseek"
+      ],
+      "homepage": "https://lymvista.github.io/DeskDive/",
+      "size": 12739,
+      "ageHours": 139,
+      "velocity": 33.1
+    },
+    {
+      "name": "Sudhendra/pretrain-index",
+      "url": "https://github.com/Sudhendra/pretrain-index",
+      "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+      "stars": 1118,
+      "forks": 321,
+      "created": "2026-12-19T21:14:14Z",
+      "lang": "TypeScript",
+      "lic": "NOASSERTION",
+      "topics": [
+        "ai-agents",
+        "cloudflare-pages",
+        "foundation-models",
+        "knowledge-base"
+      ],
+      "homepage": "https://pretrain-index.pages.dev",
+      "size": 3252,
+      "ageHours": 32,
+      "velocity": 35.3
+    }
+  ],
+  "reserves": [
+    {
+      "name": "TiElixir/blender-anything",
+      "url": "https://github.com/TiElixir/blender-anything",
+      "desc": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+      "stars": 1655,
+      "forks": 121,
+      "created": "2026-12-16T12:56:18Z",
+      "lang": "Python",
+      "lic": "MIT",
+      "topics": [
+        "3d-reconstruction",
+        "agent-skills",
+        "blender",
+        "camera-tracking"
+      ],
+      "homepage": "",
+      "size": 20064,
+      "ageHours": 112,
+      "velocity": 14.8
+    },
+    {
+      "name": "nexu-io/opentv",
+      "url": "https://github.com/nexu-io/opentv",
+      "desc": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+      "stars": 1836,
+      "forks": 383,
+      "created": "2026-12-14T16:35:31Z",
+      "lang": "TypeScript",
+      "lic": "Apache-2.0",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-video",
+        "claude-code"
+      ],
+      "homepage": "",
+      "size": 127143,
+      "ageHours": 156,
+      "velocity": 11.7
+    },
+    {
+      "name": "web-casa/divemakeup",
+      "url": "https://github.com/web-casa/divemakeup",
+      "desc": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+      "stars": 1203,
+      "forks": 83,
+      "created": "2026-12-17T04:27:51Z",
+      "lang": "Go",
+      "lic": "Apache-2.0",
+      "topics": [
+        "ai-agent",
+        "byok",
+        "computer-use",
+        "computer-use-agent"
+      ],
+      "homepage": "https://dive.makeup",
+      "size": 91245,
+      "ageHours": 96,
+      "velocity": 12.5
+    }
+  ]
+}
