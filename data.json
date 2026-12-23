@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-22T06:09:44.244Z",
+  "generatedAt": "2026-12-23T05:31:16.077Z",
   "window": {
     "days": 7,
-    "since": "2026-12-15",
+    "since": "2026-12-16",
     "minStars": 120
   },
-  "scanned": 59,
-  "passed": 51,
+  "scanned": 55,
+  "passed": 47,
   "dropped": 8,
   "droppedSamples": [
     {
@@ -28,25 +28,25 @@
       ]
     },
     {
-      "name": "bharinosha/t3code",
-      "why": [
-        "体积 <100KB 却有 300+ star，疑似空壳"
-      ]
-    },
-    {
       "name": "khang99kl/orca",
       "why": [
         "体积 <100KB 却有 300+ star，疑似空壳"
       ]
     },
     {
-      "name": "binkljinokef/rea",
+      "name": "bharinosha/t3code",
       "why": [
         "体积 <100KB 却有 300+ star，疑似空壳"
       ]
     },
     {
       "name": "vunokfertoas/artex",
+      "why": [
+        "体积 <100KB 却有 300+ star，疑似空壳"
+      ]
+    },
+    {
+      "name": "binkljinokef/rea",
       "why": [
         "体积 <100KB 却有 300+ star，疑似空壳"
       ]
@@ -60,31 +60,11 @@
   ],
   "picks": [
     {
-      "name": "walidboulanouar/freefall",
-      "url": "https://github.com/walidboulanouar/freefall",
-      "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "stars": 38927,
-      "forks": 6546,
-      "created": "2026-12-15T00:03:35Z",
-      "lang": "Python",
-      "lic": "MIT",
-      "topics": [
-        "ai-agent",
-        "claude",
-        "computer-use",
-        "desktop-agent"
-      ],
-      "homepage": "freefall.run",
-      "size": 14929,
-      "ageHours": 174,
-      "velocity": 223.6
-    },
-    {
       "name": "Bndrwe/bob",
       "url": "https://github.com/Bndrwe/bob",
-      "desc": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.",
-      "stars": 2888,
-      "forks": 256,
+      "desc": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
+      "stars": 3157,
+      "forks": 280,
       "created": "2026-12-18T20:56:48Z",
       "lang": "Python",
       "lic": "MIT",
@@ -95,36 +75,16 @@
         "cad"
       ],
       "homepage": "https://github.com/bndrwe/bob/releases/latest",
-      "size": 31767,
-      "ageHours": 81,
-      "velocity": 35.6
-    },
-    {
-      "name": "lymvista/DeskDive",
-      "url": "https://github.com/lymvista/DeskDive",
-      "desc": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-      "stars": 5045,
-      "forks": 557,
-      "created": "2026-12-15T09:45:49Z",
-      "lang": "Rust",
-      "lic": "Apache-2.0",
-      "topics": [
-        "codex",
-        "computer-use",
-        "computer-use-agent",
-        "deepseek"
-      ],
-      "homepage": "https://lymvista.github.io/DeskDive/",
-      "size": 12241,
-      "ageHours": 164,
-      "velocity": 30.7
+      "size": 35101,
+      "ageHours": 105,
+      "velocity": 30.2
     },
     {
       "name": "Sudhendra/pretrain-index",
       "url": "https://github.com/Sudhendra/pretrain-index",
       "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
-      "stars": 1688,
-      "forks": 451,
+      "stars": 1740,
+      "forks": 461,
       "created": "2026-12-19T21:14:14Z",
       "lang": "TypeScript",
       "lic": "NOASSERTION",
@@ -134,17 +94,17 @@
         "foundation-models",
         "knowledge-base"
       ],
-      "homepage": "https://pretrain-index.pages.dev",
-      "size": 3461,
-      "ageHours": 57,
-      "velocity": 29.7
+      "homepage": "https://pretrainindex.org",
+      "size": 3874,
+      "ageHours": 80,
+      "velocity": 21.7
     },
     {
       "name": "TiElixir/blender-anything",
       "url": "https://github.com/TiElixir/blender-anything",
       "desc": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
-      "stars": 1885,
-      "forks": 142,
+      "stars": 2005,
+      "forks": 155,
       "created": "2026-12-16T12:56:18Z",
       "lang": "Python",
       "lic": "MIT",
@@ -156,57 +116,15 @@
       ],
       "homepage": "",
       "size": 20082,
-      "ageHours": 137,
-      "velocity": 13.7
-    }
-  ],
-  "reserves": [
-    {
-      "name": "web-casa/divemakeup",
-      "url": "https://github.com/web-casa/divemakeup",
-      "desc": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
-      "stars": 1302,
-      "forks": 88,
-      "created": "2026-12-17T04:27:51Z",
-      "lang": "Go",
-      "lic": "NOASSERTION",
-      "topics": [
-        "ai-agent",
-        "byok",
-        "computer-use",
-        "computer-use-agent"
-      ],
-      "homepage": "https://dive.makeup",
-      "size": 94714,
-      "ageHours": 122,
-      "velocity": 10.7
-    },
-    {
-      "name": "yushu-ing/MacOverseas",
-      "url": "https://github.com/yushu-ing/MacOverseas",
-      "desc": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Maps & iCloud Private Relay on China/Global Mac (Liquid Glass · 中文/日本語/EN)",
-      "stars": 1312,
-      "forks": 102,
-      "created": "2026-12-16T07:40:07Z",
-      "lang": "Swift",
-      "lic": "GPL-3.0",
-      "topics": [
-        "appkit",
-        "apple-intelligence",
-        "apple-maps",
-        "apple-news"
-      ],
-      "homepage": "https://yushu-ing.github.io/MacOverseas/",
-      "size": 16905,
-      "ageHours": 142,
-      "velocity": 9.2
+      "ageHours": 161,
+      "velocity": 12.5
     },
     {
       "name": "qybaihe/skyphone",
       "url": "https://github.com/qybaihe/skyphone",
       "desc": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
-      "stars": 496,
-      "forks": 82,
+      "stars": 843,
+      "forks": 134,
       "created": "2026-12-20T16:38:28Z",
       "lang": "Rust",
       "lic": "MIT",
@@ -217,9 +135,91 @@
         "chatgpt"
       ],
       "homepage": "https://skyphone.dev",
-      "size": 13071,
-      "ageHours": 38,
-      "velocity": 13.2
+      "size": 13554,
+      "ageHours": 61,
+      "velocity": 13.8
+    },
+    {
+      "name": "web-casa/divemakeup",
+      "url": "https://github.com/web-casa/divemakeup",
+      "desc": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+      "stars": 1354,
+      "forks": 96,
+      "created": "2026-12-17T04:27:51Z",
+      "lang": "Go",
+      "lic": "Apache-2.0",
+      "topics": [
+        "ai-agent",
+        "byok",
+        "computer-use",
+        "computer-use-agent"
+      ],
+      "homepage": "https://dive.makeup",
+      "size": 91900,
+      "ageHours": 145,
+      "velocity": 9.3
+    }
+  ],
+  "reserves": [
+    {
+      "name": "yushu-ing/MacOverseas",
+      "url": "https://github.com/yushu-ing/MacOverseas",
+      "desc": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Maps & iCloud Private Relay on China/Global Mac (Liquid Glass · 中文/日本語/EN)",
+      "stars": 1380,
+      "forks": 104,
+      "created": "2026-12-16T07:40:07Z",
+      "lang": "Swift",
+      "lic": "GPL-3.0",
+      "topics": [
+        "appkit",
+        "apple-intelligence",
+        "apple-maps",
+        "apple-news"
+      ],
+      "homepage": "https://yushu-ing.github.io/MacOverseas/",
+      "size": 15538,
+      "ageHours": 166,
+      "velocity": 8.3
+    },
+    {
+      "name": "xuliang2024/lowb",
+      "url": "https://github.com/xuliang2024/lowb",
+      "desc": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
+      "stars": 1036,
+      "forks": 122,
+      "created": "2026-12-16T14:46:24Z",
+      "lang": "TypeScript",
+      "lic": "NOASSERTION",
+      "topics": [
+        "ai",
+        "ai-agent",
+        "ai-pricing",
+        "ai-subscription"
+      ],
+      "homepage": "https://lowb.cc",
+      "size": 1215,
+      "ageHours": 159,
+      "velocity": 6.5
+    },
+    {
+      "name": "huizhi-ai/AI-IAM",
+      "url": "https://github.com/huizhi-ai/AI-IAM",
+      "desc": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
+      "stars": 814,
+      "forks": 37,
+      "created": "2026-12-16T08:59:17Z",
+      "lang": "Java",
+      "lic": "MIT",
+      "topics": [
+        "ai-agent",
+        "apisix",
+        "iam",
+        "litellm"
+      ],
+      "homepage": "https://github.com/huizhi-ai",
+      "size": 2348,
+      "ageHours": 165,
+      "velocity": 4.9
     }
   ]
 }
