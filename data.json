@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-23T05:31:16.077Z",
+  "generatedAt": "2026-12-24T05:36:07.531Z",
   "window": {
     "days": 7,
-    "since": "2026-12-16",
+    "since": "2026-12-17",
     "minStars": 120
   },
-  "scanned": 55,
-  "passed": 47,
+  "scanned": 51,
+  "passed": 43,
   "dropped": 8,
   "droppedSamples": [
     {
@@ -19,6 +19,12 @@
       "name": "biomklfasery/decepticon",
       "why": [
         "体积 <100KB 却有 300+ star，疑似空壳"
+      ]
+    },
+    {
+      "name": "valvo2999/claude-jailbreak",
+      "why": [
+        "命中黑名单关键词"
       ]
     },
     {
@@ -50,12 +56,6 @@
       "why": [
         "体积 <100KB 却有 300+ star，疑似空壳"
       ]
-    },
-    {
-      "name": "DeadInternetStudios/dead-internet-skills",
-      "why": [
-        "无有效描述"
-      ]
     }
   ],
   "picks": [
@@ -63,8 +63,8 @@
       "name": "Bndrwe/bob",
       "url": "https://github.com/Bndrwe/bob",
       "desc": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
-      "stars": 3157,
-      "forks": 280,
+      "stars": 3568,
+      "forks": 321,
       "created": "2026-12-18T20:56:48Z",
       "lang": "Python",
       "lic": "MIT",
@@ -75,16 +75,16 @@
         "cad"
       ],
       "homepage": "https://github.com/bndrwe/bob/releases/latest",
-      "size": 35101,
-      "ageHours": 105,
-      "velocity": 30.2
+      "size": 38511,
+      "ageHours": 129,
+      "velocity": 27.7
     },
     {
       "name": "Sudhendra/pretrain-index",
       "url": "https://github.com/Sudhendra/pretrain-index",
       "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
-      "stars": 1740,
-      "forks": 461,
+      "stars": 1777,
+      "forks": 470,
       "created": "2026-12-19T21:14:14Z",
       "lang": "TypeScript",
       "lic": "NOASSERTION",
@@ -95,36 +95,16 @@
         "knowledge-base"
       ],
       "homepage": "https://pretrainindex.org",
-      "size": 3874,
-      "ageHours": 80,
-      "velocity": 21.7
-    },
-    {
-      "name": "TiElixir/blender-anything",
-      "url": "https://github.com/TiElixir/blender-anything",
-      "desc": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
-      "stars": 2005,
-      "forks": 155,
-      "created": "2026-12-16T12:56:18Z",
-      "lang": "Python",
-      "lic": "MIT",
-      "topics": [
-        "3d-reconstruction",
-        "agent-skills",
-        "blender",
-        "camera-tracking"
-      ],
-      "homepage": "",
-      "size": 20082,
-      "ageHours": 161,
-      "velocity": 12.5
+      "size": 3464,
+      "ageHours": 104,
+      "velocity": 17
     },
     {
       "name": "qybaihe/skyphone",
       "url": "https://github.com/qybaihe/skyphone",
       "desc": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
-      "stars": 843,
-      "forks": 134,
+      "stars": 1002,
+      "forks": 153,
       "created": "2026-12-20T16:38:28Z",
       "lang": "Rust",
       "lic": "MIT",
@@ -135,16 +115,16 @@
         "chatgpt"
       ],
       "homepage": "https://skyphone.dev",
-      "size": 13554,
-      "ageHours": 61,
-      "velocity": 13.8
+      "size": 13921,
+      "ageHours": 85,
+      "velocity": 11.8
     },
     {
       "name": "web-casa/divemakeup",
       "url": "https://github.com/web-casa/divemakeup",
       "desc": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
-      "stars": 1354,
-      "forks": 96,
+      "stars": 1402,
+      "forks": 101,
       "created": "2026-12-17T04:27:51Z",
       "lang": "Go",
       "lic": "Apache-2.0",
@@ -155,71 +135,91 @@
         "computer-use-agent"
       ],
       "homepage": "https://dive.makeup",
-      "size": 91900,
-      "ageHours": 145,
-      "velocity": 9.3
+      "size": 212659,
+      "ageHours": 169,
+      "velocity": 8.3
+    },
+    {
+      "name": "erfanzar/inferrax",
+      "url": "https://github.com/erfanzar/inferrax",
+      "desc": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+      "stars": 433,
+      "forks": 20,
+      "created": "2026-12-22T23:17:36Z",
+      "lang": "Rust",
+      "lic": "MIT",
+      "topics": [
+        "anthropic-api",
+        "apple-silicon",
+        "inference",
+        "llm"
+      ],
+      "homepage": "",
+      "size": 7489,
+      "ageHours": 30,
+      "velocity": 14.3
     }
   ],
   "reserves": [
     {
-      "name": "yushu-ing/MacOverseas",
-      "url": "https://github.com/yushu-ing/MacOverseas",
-      "desc": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Maps & iCloud Private Relay on China/Global Mac (Liquid Glass · 中文/日本語/EN)",
-      "stars": 1380,
-      "forks": 104,
-      "created": "2026-12-16T07:40:07Z",
-      "lang": "Swift",
-      "lic": "GPL-3.0",
-      "topics": [
-        "appkit",
-        "apple-intelligence",
-        "apple-maps",
-        "apple-news"
-      ],
-      "homepage": "https://yushu-ing.github.io/MacOverseas/",
-      "size": 15538,
-      "ageHours": 166,
-      "velocity": 8.3
-    },
-    {
-      "name": "xuliang2024/lowb",
-      "url": "https://github.com/xuliang2024/lowb",
-      "desc": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
-      "stars": 1036,
-      "forks": 122,
-      "created": "2026-12-16T14:46:24Z",
-      "lang": "TypeScript",
-      "lic": "NOASSERTION",
-      "topics": [
-        "ai",
-        "ai-agent",
-        "ai-pricing",
-        "ai-subscription"
-      ],
-      "homepage": "https://lowb.cc",
-      "size": 1215,
-      "ageHours": 159,
-      "velocity": 6.5
-    },
-    {
-      "name": "huizhi-ai/AI-IAM",
-      "url": "https://github.com/huizhi-ai/AI-IAM",
-      "desc": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
-      "stars": 814,
-      "forks": 37,
-      "created": "2026-12-16T08:59:17Z",
-      "lang": "Java",
+      "name": "JoasASantos/artex-arsenal-kit",
+      "url": "https://github.com/JoasASantos/artex-arsenal-kit",
+      "desc": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.",
+      "stars": 704,
+      "forks": 290,
+      "created": "2026-12-18T00:46:49Z",
+      "lang": "Python",
       "lic": "MIT",
       "topics": [
-        "ai-agent",
-        "apisix",
-        "iam",
-        "litellm"
+        "ai-redteam",
+        "artex",
+        "bugbounty",
+        "mcp"
       ],
-      "homepage": "https://github.com/huizhi-ai",
-      "size": 2348,
-      "ageHours": 165,
-      "velocity": 4.9
+      "homepage": "",
+      "size": 9646,
+      "ageHours": 149,
+      "velocity": 4.7
+    },
+    {
+      "name": "thom-heinrich/piratecontextprotocol",
+      "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+      "desc": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do.",
+      "stars": 561,
+      "forks": 18,
+      "created": "2026-12-20T12:23:43Z",
+      "lang": "Python",
+      "lic": "MIT",
+      "topics": [
+        "agent-to-agent",
+        "ai-agents",
+        "capability-urls",
+        "hypermedia"
+      ],
+      "homepage": "https://pcp.cx/",
+      "size": 5825,
+      "ageHours": 89,
+      "velocity": 6.3
+    },
+    {
+      "name": "AlibabaResearch/SparkDiffusion",
+      "url": "https://github.com/AlibabaResearch/SparkDiffusion",
+      "desc": "Unified acceleration for video and streaming audio-visual generation. SparkDiffusion: RoLA × CrossDistill × FP8, up to 265× on Wan. SparkStreamer: 33B MiniMax-H3 streaming video + stereo audio on RTX 5090.",
+      "stars": 473,
+      "forks": 65,
+      "created": "2026-12-17T04:48:23Z",
+      "lang": "Python",
+      "lic": "Apache-2.0",
+      "topics": [
+        "comfyui",
+        "diffusion-models",
+        "efficient-inference",
+        "fp8"
+      ],
+      "homepage": "https://sparkdiffusion.github.io/",
+      "size": 19291,
+      "ageHours": 169,
+      "velocity": 2.8
     }
   ]
 }
