@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-24T05:36:07.531Z",
+  "generatedAt": "2026-12-25T05:23:44.347Z",
   "window": {
     "days": 7,
-    "since": "2026-12-17",
+    "since": "2026-12-18",
     "minStars": 120
   },
-  "scanned": 51,
-  "passed": 43,
-  "dropped": 8,
+  "scanned": 56,
+  "passed": 49,
+  "dropped": 7,
   "droppedSamples": [
     {
-      "name": "gmidave/ai-motion-studio",
+      "name": "binkljinokef/strix",
       "why": [
         "体积 <100KB 却有 300+ star，疑似空壳"
       ]
     },
     {
-      "name": "biomklfasery/decepticon",
+      "name": "zeeekh35k/firecrawl",
       "why": [
         "体积 <100KB 却有 300+ star，疑似空壳"
       ]
@@ -50,21 +50,15 @@
       "why": [
         "体积 <100KB 却有 300+ star，疑似空壳"
       ]
-    },
-    {
-      "name": "binkljinokef/rea",
-      "why": [
-        "体积 <100KB 却有 300+ star，疑似空壳"
-      ]
     }
   ],
   "picks": [
     {
       "name": "Bndrwe/bob",
       "url": "https://github.com/Bndrwe/bob",
-      "desc": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
-      "stars": 3568,
-      "forks": 321,
+      "desc": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
+      "stars": 3893,
+      "forks": 356,
       "created": "2026-12-18T20:56:48Z",
       "lang": "Python",
       "lic": "MIT",
@@ -75,16 +69,36 @@
         "cad"
       ],
       "homepage": "https://github.com/bndrwe/bob/releases/latest",
-      "size": 38511,
-      "ageHours": 129,
-      "velocity": 27.7
+      "size": 40514,
+      "ageHours": 152,
+      "velocity": 25.5
+    },
+    {
+      "name": "xingrui7878-crypto/LokoSpace-AI-Desktop",
+      "url": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
+      "desc": "LokoSpace AI Desktop | Forward Deployed Engineering (FDE), multi-agent collaboration, Agent Harness & AI plugin marketplace. Build and sell plugins with Claude Code, Codex and MCP. On-premises deployment & R7 edge AI appliance. 企业级 FDE 落地方案、多智能体群聊、AI 业务插件开发与商业化、私有化部署、端侧算力盒子、FDE 学习实训。",
+      "stars": 1168,
+      "forks": 148,
+      "created": "2026-12-22T09:24:35Z",
+      "lang": "TypeScript",
+      "lic": "MIT",
+      "topics": [
+        "agent-harness",
+        "agent-orchestration",
+        "ai-agents",
+        "ai-desktop"
+      ],
+      "homepage": "https://xingrui7878-crypto.github.io/LokoSpace-AI-Desktop/",
+      "size": 30726,
+      "ageHours": 68,
+      "velocity": 17.2
     },
     {
       "name": "Sudhendra/pretrain-index",
       "url": "https://github.com/Sudhendra/pretrain-index",
       "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
-      "stars": 1777,
-      "forks": 470,
+      "stars": 1799,
+      "forks": 471,
       "created": "2026-12-19T21:14:14Z",
       "lang": "TypeScript",
       "lic": "NOASSERTION",
@@ -95,16 +109,36 @@
         "knowledge-base"
       ],
       "homepage": "https://pretrainindex.org",
-      "size": 3464,
-      "ageHours": 104,
-      "velocity": 17
+      "size": 3428,
+      "ageHours": 128,
+      "velocity": 14
+    },
+    {
+      "name": "zeeekh35k/deepseek-pojia",
+      "url": "https://github.com/zeeekh35k/deepseek-pojia",
+      "desc": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
+      "stars": 551,
+      "forks": 8,
+      "created": "2026-12-23T22:15:33Z",
+      "lang": "Python",
+      "lic": "NOASSERTION",
+      "topics": [
+        "ai",
+        "deepseek",
+        "dsh",
+        "jailbreak"
+      ],
+      "homepage": "https://zeeekh35k.github.io/deepseek-pojia/",
+      "size": 283,
+      "ageHours": 31,
+      "velocity": 17.7
     },
     {
       "name": "qybaihe/skyphone",
       "url": "https://github.com/qybaihe/skyphone",
       "desc": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
-      "stars": 1002,
-      "forks": 153,
+      "stars": 1104,
+      "forks": 164,
       "created": "2026-12-20T16:38:28Z",
       "lang": "Rust",
       "lic": "MIT",
@@ -115,36 +149,18 @@
         "chatgpt"
       ],
       "homepage": "https://skyphone.dev",
-      "size": 13921,
-      "ageHours": 85,
-      "velocity": 11.8
-    },
-    {
-      "name": "web-casa/divemakeup",
-      "url": "https://github.com/web-casa/divemakeup",
-      "desc": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
-      "stars": 1402,
-      "forks": 101,
-      "created": "2026-12-17T04:27:51Z",
-      "lang": "Go",
-      "lic": "Apache-2.0",
-      "topics": [
-        "ai-agent",
-        "byok",
-        "computer-use",
-        "computer-use-agent"
-      ],
-      "homepage": "https://dive.makeup",
-      "size": 212659,
-      "ageHours": 169,
-      "velocity": 8.3
-    },
+      "size": 14069,
+      "ageHours": 109,
+      "velocity": 10.2
+    }
+  ],
+  "reserves": [
     {
       "name": "erfanzar/inferrax",
       "url": "https://github.com/erfanzar/inferrax",
       "desc": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
-      "stars": 433,
-      "forks": 20,
+      "stars": 714,
+      "forks": 46,
       "created": "2026-12-22T23:17:36Z",
       "lang": "Rust",
       "lic": "MIT",
@@ -156,17 +172,35 @@
       ],
       "homepage": "",
       "size": 7489,
-      "ageHours": 30,
-      "velocity": 14.3
-    }
-  ],
-  "reserves": [
+      "ageHours": 54,
+      "velocity": 13.2
+    },
+    {
+      "name": "thom-heinrich/piratecontextprotocol",
+      "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+      "desc": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.",
+      "stars": 798,
+      "forks": 25,
+      "created": "2026-12-20T12:23:43Z",
+      "lang": "Python",
+      "lic": "MIT",
+      "topics": [
+        "agent-to-agent",
+        "ai-agents",
+        "capability-urls",
+        "hypermedia"
+      ],
+      "homepage": "https://pcp.cx/",
+      "size": 6155,
+      "ageHours": 113,
+      "velocity": 7.1
+    },
     {
       "name": "JoasASantos/artex-arsenal-kit",
       "url": "https://github.com/JoasASantos/artex-arsenal-kit",
       "desc": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.",
-      "stars": 704,
-      "forks": 290,
+      "stars": 731,
+      "forks": 300,
       "created": "2026-12-18T00:46:49Z",
       "lang": "Python",
       "lic": "MIT",
@@ -178,48 +212,8 @@
       ],
       "homepage": "",
       "size": 9646,
-      "ageHours": 149,
-      "velocity": 4.7
-    },
-    {
-      "name": "thom-heinrich/piratecontextprotocol",
-      "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-      "desc": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do.",
-      "stars": 561,
-      "forks": 18,
-      "created": "2026-12-20T12:23:43Z",
-      "lang": "Python",
-      "lic": "MIT",
-      "topics": [
-        "agent-to-agent",
-        "ai-agents",
-        "capability-urls",
-        "hypermedia"
-      ],
-      "homepage": "https://pcp.cx/",
-      "size": 5825,
-      "ageHours": 89,
-      "velocity": 6.3
-    },
-    {
-      "name": "AlibabaResearch/SparkDiffusion",
-      "url": "https://github.com/AlibabaResearch/SparkDiffusion",
-      "desc": "Unified acceleration for video and streaming audio-visual generation. SparkDiffusion: RoLA × CrossDistill × FP8, up to 265× on Wan. SparkStreamer: 33B MiniMax-H3 streaming video + stereo audio on RTX 5090.",
-      "stars": 473,
-      "forks": 65,
-      "created": "2026-12-17T04:48:23Z",
-      "lang": "Python",
-      "lic": "Apache-2.0",
-      "topics": [
-        "comfyui",
-        "diffusion-models",
-        "efficient-inference",
-        "fp8"
-      ],
-      "homepage": "https://sparkdiffusion.github.io/",
-      "size": 19291,
-      "ageHours": 169,
-      "velocity": 2.8
+      "ageHours": 173,
+      "velocity": 4.2
     }
   ]
 }
