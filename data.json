@@ -1,26 +1,14 @@
 {
-  "generatedAt": "2026-12-25T05:23:44.347Z",
+  "generatedAt": "2026-12-26T05:19:59.660Z",
   "window": {
     "days": 7,
-    "since": "2026-12-18",
+    "since": "2026-12-19",
     "minStars": 120
   },
-  "scanned": 56,
-  "passed": 49,
-  "dropped": 7,
+  "scanned": 60,
+  "passed": 46,
+  "dropped": 14,
   "droppedSamples": [
-    {
-      "name": "binkljinokef/strix",
-      "why": [
-        "体积 <100KB 却有 300+ star，疑似空壳"
-      ]
-    },
-    {
-      "name": "zeeekh35k/firecrawl",
-      "why": [
-        "体积 <100KB 却有 300+ star，疑似空壳"
-      ]
-    },
     {
       "name": "valvo2999/claude-jailbreak",
       "why": [
@@ -28,77 +16,99 @@
       ]
     },
     {
-      "name": "yyexee/dsh-go",
+      "name": "Octobersama/android-jailbreak-skills",
       "why": [
-        "体积 <100KB 却有 300+ star，疑似空壳"
+        "命中黑名单关键词"
       ]
     },
     {
-      "name": "khang99kl/orca",
+      "name": "hawerjamon/gpt-pojia",
       "why": [
-        "体积 <100KB 却有 300+ star，疑似空壳"
+        "同一分钟批量建仓，判定为马甲群"
       ]
     },
     {
-      "name": "bharinosha/t3code",
+      "name": "casoukmilert/codex-pojia",
       "why": [
-        "体积 <100KB 却有 300+ star，疑似空壳"
+        "同一分钟批量建仓，判定为马甲群"
       ]
     },
     {
-      "name": "vunokfertoas/artex",
+      "name": "binkljinokef/claude-pojia",
       "why": [
-        "体积 <100KB 却有 300+ star，疑似空壳"
+        "同一分钟批量建仓，判定为马甲群"
+      ]
+    },
+    {
+      "name": "hawerjamon/ai-character",
+      "why": [
+        "同一分钟批量建仓，判定为马甲群"
+      ]
+    },
+    {
+      "name": "vunokfertoas/medusa",
+      "why": [
+        "同一分钟批量建仓，判定为马甲群"
+      ]
+    },
+    {
+      "name": "joranemla/duckdb",
+      "why": [
+        "同一分钟批量建仓，判定为马甲群"
+      ]
+    },
+    {
+      "name": "casoukmilert/erpnext",
+      "why": [
+        "同一分钟批量建仓，判定为马甲群"
+      ]
+    },
+    {
+      "name": "binkljinokef/twenty",
+      "why": [
+        "同一分钟批量建仓，判定为马甲群"
+      ]
+    },
+    {
+      "name": "bharinosha/vibe-trading",
+      "why": [
+        "同一分钟批量建仓，判定为马甲群"
+      ]
+    },
+    {
+      "name": "khang99kl/infisical",
+      "why": [
+        "同一分钟批量建仓，判定为马甲群"
       ]
     }
   ],
   "picks": [
     {
-      "name": "Bndrwe/bob",
-      "url": "https://github.com/Bndrwe/bob",
-      "desc": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
-      "stars": 3893,
-      "forks": 356,
-      "created": "2026-12-18T20:56:48Z",
-      "lang": "Python",
+      "name": "context-dot-dev/blood-browser",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "stars": 584,
+      "forks": 29,
+      "created": "2026-12-25T22:36:33Z",
+      "lang": "JavaScript",
       "lic": "MIT",
       "topics": [
-        "3d",
-        "agents",
-        "ai-agents",
-        "cad"
+        "automation",
+        "blood",
+        "browser",
+        "cdp"
       ],
-      "homepage": "https://github.com/bndrwe/bob/releases/latest",
-      "size": 40514,
-      "ageHours": 152,
-      "velocity": 25.5
-    },
-    {
-      "name": "xingrui7878-crypto/LokoSpace-AI-Desktop",
-      "url": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
-      "desc": "LokoSpace AI Desktop | Forward Deployed Engineering (FDE), multi-agent collaboration, Agent Harness & AI plugin marketplace. Build and sell plugins with Claude Code, Codex and MCP. On-premises deployment & R7 edge AI appliance. 企业级 FDE 落地方案、多智能体群聊、AI 业务插件开发与商业化、私有化部署、端侧算力盒子、FDE 学习实训。",
-      "stars": 1168,
-      "forks": 148,
-      "created": "2026-12-22T09:24:35Z",
-      "lang": "TypeScript",
-      "lic": "MIT",
-      "topics": [
-        "agent-harness",
-        "agent-orchestration",
-        "ai-agents",
-        "ai-desktop"
-      ],
-      "homepage": "https://xingrui7878-crypto.github.io/LokoSpace-AI-Desktop/",
-      "size": 30726,
-      "ageHours": 68,
-      "velocity": 17.2
+      "homepage": "https://bloodbrowser.context.dev",
+      "size": 11940,
+      "ageHours": 7,
+      "velocity": 86.9
     },
     {
       "name": "Sudhendra/pretrain-index",
       "url": "https://github.com/Sudhendra/pretrain-index",
       "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
-      "stars": 1799,
-      "forks": 471,
+      "stars": 1809,
+      "forks": 472,
       "created": "2026-12-19T21:14:14Z",
       "lang": "TypeScript",
       "lic": "NOASSERTION",
@@ -110,35 +120,15 @@
       ],
       "homepage": "https://pretrainindex.org",
       "size": 3428,
-      "ageHours": 128,
-      "velocity": 14
-    },
-    {
-      "name": "zeeekh35k/deepseek-pojia",
-      "url": "https://github.com/zeeekh35k/deepseek-pojia",
-      "desc": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
-      "stars": 551,
-      "forks": 8,
-      "created": "2026-12-23T22:15:33Z",
-      "lang": "Python",
-      "lic": "NOASSERTION",
-      "topics": [
-        "ai",
-        "deepseek",
-        "dsh",
-        "jailbreak"
-      ],
-      "homepage": "https://zeeekh35k.github.io/deepseek-pojia/",
-      "size": 283,
-      "ageHours": 31,
-      "velocity": 17.7
+      "ageHours": 152,
+      "velocity": 11.9
     },
     {
       "name": "qybaihe/skyphone",
       "url": "https://github.com/qybaihe/skyphone",
       "desc": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
-      "stars": 1104,
-      "forks": 164,
+      "stars": 1165,
+      "forks": 176,
       "created": "2026-12-20T16:38:28Z",
       "lang": "Rust",
       "lic": "MIT",
@@ -149,18 +139,36 @@
         "chatgpt"
       ],
       "homepage": "https://skyphone.dev",
-      "size": 14069,
-      "ageHours": 109,
-      "velocity": 10.2
-    }
-  ],
-  "reserves": [
+      "size": 14416,
+      "ageHours": 133,
+      "velocity": 8.8
+    },
+    {
+      "name": "zeeekh35k/deepseek-pojia",
+      "url": "https://github.com/zeeekh35k/deepseek-pojia",
+      "desc": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
+      "stars": 669,
+      "forks": 11,
+      "created": "2026-12-23T22:15:33Z",
+      "lang": "Python",
+      "lic": "NOASSERTION",
+      "topics": [
+        "ai",
+        "deepseek",
+        "dsh",
+        "jailbreak"
+      ],
+      "homepage": "https://zeeekh35k.github.io/deepseek-pojia/",
+      "size": 287,
+      "ageHours": 55,
+      "velocity": 12.1
+    },
     {
       "name": "erfanzar/inferrax",
       "url": "https://github.com/erfanzar/inferrax",
       "desc": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
-      "stars": 714,
-      "forks": 46,
+      "stars": 803,
+      "forks": 61,
       "created": "2026-12-22T23:17:36Z",
       "lang": "Rust",
       "lic": "MIT",
@@ -171,16 +179,38 @@
         "llm"
       ],
       "homepage": "",
-      "size": 7489,
-      "ageHours": 54,
-      "velocity": 13.2
+      "size": 13717,
+      "ageHours": 78,
+      "velocity": 10.3
+    }
+  ],
+  "reserves": [
+    {
+      "name": "ConnorAILaurent/PawMuse",
+      "url": "https://github.com/ConnorAILaurent/PawMuse",
+      "desc": "🐾 PawMuse (爪语) — 3D/2D 活体键鼠同步 AI 伴宠（Yamaha C5 四手联弹 · AI 晨晚报 · 4席云端合租 · 实宠照 0.1s 变 3D）| Live 3D Desktop AI Pet for macOS, Windows & Web",
+      "stars": 802,
+      "forks": 37,
+      "created": "2026-12-22T08:07:57Z",
+      "lang": "未标注",
+      "lic": "NOASSERTION",
+      "topics": [
+        "3d-pet",
+        "ai-agent",
+        "ai-desktop-pet",
+        "desktop-companion"
+      ],
+      "homepage": "https://pawmuse.feixucoffee.xyz",
+      "size": 7841,
+      "ageHours": 93,
+      "velocity": 8.6
     },
     {
       "name": "thom-heinrich/piratecontextprotocol",
       "url": "https://github.com/thom-heinrich/piratecontextprotocol",
       "desc": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.",
-      "stars": 798,
-      "forks": 25,
+      "stars": 957,
+      "forks": 36,
       "created": "2026-12-20T12:23:43Z",
       "lang": "Python",
       "lic": "MIT",
@@ -192,28 +222,28 @@
       ],
       "homepage": "https://pcp.cx/",
       "size": 6155,
-      "ageHours": 113,
-      "velocity": 7.1
+      "ageHours": 137,
+      "velocity": 7
     },
     {
-      "name": "JoasASantos/artex-arsenal-kit",
-      "url": "https://github.com/JoasASantos/artex-arsenal-kit",
-      "desc": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.",
-      "stars": 731,
-      "forks": 300,
-      "created": "2026-12-18T00:46:49Z",
+      "name": "pingdotgg/t3os",
+      "url": "https://github.com/pingdotgg/t3os",
+      "desc": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+      "stars": 845,
+      "forks": 51,
+      "created": "2026-12-21T09:14:37Z",
       "lang": "Python",
       "lic": "MIT",
       "topics": [
-        "ai-redteam",
-        "artex",
-        "bugbounty",
-        "mcp"
+        "ai-agents",
+        "autoinstall",
+        "claude-code",
+        "codex"
       ],
-      "homepage": "",
-      "size": 9646,
-      "ageHours": 173,
-      "velocity": 4.2
+      "homepage": "https://t3os.dev",
+      "size": 691,
+      "ageHours": 116,
+      "velocity": 7.3
     }
   ]
 }
